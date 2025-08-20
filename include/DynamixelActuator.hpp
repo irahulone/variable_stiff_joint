@@ -8,7 +8,6 @@ public:
   bool setAngle(double radians);
   double getAngle();
   bool setTorque(double torque);
-  void ListIds();
   bool setId(uint8_t ID);
   void setReferenceAngle();
 

@@ -65,16 +65,6 @@ bool DynamixelActuator::setTorque(double torque) {
   return shield.setGoalCurrent(ID, torque, UNIT_PERCENT);
 }
 
-void DynamixelActuator::ListIds() {
-
-  for(uint8_t id = 0; id < DXL_BROADCAST_ID; id++) 
-      {
-        if(shield.ping(id)) 
-        {
-        Serial.println(id);
-        }
-      }
-}
 
 bool DynamixelActuator::setAngle(double radians) {
   return shield.setGoalPosition(ID, radians*RAD_TO_DEG, UNIT_DEGREE);
